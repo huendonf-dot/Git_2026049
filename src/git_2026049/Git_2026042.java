@@ -8,13 +8,14 @@ package git_2026049;
  *
  * @author huend
  */
-public class Git_2026049 {
+public class Git_2026042 {
 
     /**
      * @param args the command line arguments
      */
     public static void main(String[] args) {
         // TODO code application logic here
+        System.out.println("Huendon - 2026042");
     }
     
 }
